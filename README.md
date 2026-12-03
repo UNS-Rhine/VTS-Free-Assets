@@ -10,9 +10,9 @@ I like making fun things and sharing them with others!
 
 ## Asset Library | 资源目录
 
-| Item / 作品 | Download / 下载 |
-|---|---|
-| Tata-chan's Brutal Training / 塔塔酱的严苛训练 | Coming Soon |
+| Item / 作品 | Version / 版本 | Download / 下载 |
+|---|---|---|
+| Tata-chan's Brutal Training / 塔塔酱的严苛训练 | v1.0.0 | [Download / 下载](https://github.com/UNS-Rhine/VTS-Free-Assets/releases/tag/TataChan-v1.0.0) |
 
 [View All Releases / 查看全部资源](https://github.com/UNS-Rhine/VTS-Free-Assets/releases)
 
